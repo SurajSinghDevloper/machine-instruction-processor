@@ -1,0 +1,70 @@
+{"level":"info","message":"MongoDB Connected: localhost","timestamp":"2025-08-22T17:53:54.200Z"}
+{"level":"info","message":"Starting polling service with interval: */1 * * * *","timestamp":"2025-08-22T17:53:54.205Z"}
+{"level":"info","message":"Polling target: undefined","timestamp":"2025-08-22T17:53:54.205Z"}
+{"level":"info","message":"MongoDB URI: undefined","timestamp":"2025-08-22T17:53:54.206Z"}
+{"level":"info","message":"Polling service started successfully","timestamp":"2025-08-22T17:53:54.211Z"}
+{"level":"info","message":"Machine instruction processor running on port 3000","timestamp":"2025-08-22T17:53:54.218Z"}
+{"level":"info","message":"API URL: http://69.197.164.192:7114/api/machineInstructions/latest","timestamp":"2025-08-22T17:53:54.219Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T17:54:09.393Z"}
+{"level":"info","message":"Making SOAP request to http://localhost:8181/iclock/WebAPIService.asmx?op=AddEmployee for operation AddEmployee","timestamp":"2025-08-22T17:54:09.542Z"}
+{"level":"info","message":"SOAP request successful for operation AddEmployee","timestamp":"2025-08-22T17:54:10.084Z"}
+{"level":"info","message":"Successfully processed instruction MACID_003","timestamp":"2025-08-22T17:54:10.105Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T17:54:10.105Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T17:55:02.010Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T17:55:02.020Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T17:55:02.021Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T17:56:01.517Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T17:56:01.524Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T17:56:01.525Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T17:57:01.915Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T17:57:01.924Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T17:57:01.925Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T17:58:01.496Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T17:58:01.500Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T17:58:01.501Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T17:59:01.871Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T17:59:01.879Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T17:59:01.880Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:00:01.498Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:00:01.507Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:00:01.508Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:01:01.894Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:01:01.904Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:01:01.905Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:02:01.311Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:02:01.316Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:02:01.316Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:03:01.937Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:03:01.945Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:03:01.947Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:04:01.439Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:04:01.449Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:04:01.451Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:05:01.858Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:05:01.867Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:05:01.868Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:06:01.384Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:06:01.392Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:06:01.393Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:07:01.756Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:07:01.760Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:07:01.761Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:08:01.096Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:08:01.099Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:08:01.100Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:09:01.642Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:09:01.646Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:09:01.647Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:10:01.971Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:10:01.974Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:10:01.974Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:11:01.587Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:11:01.594Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:11:01.595Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:12:01.972Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:12:01.979Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:12:01.987Z"}
+{"level":"info","message":"Found new instruction: MACID_003","timestamp":"2025-08-22T18:13:01.534Z"}
+{"level":"info","message":"Instruction MACID_003 already processed, skipping","timestamp":"2025-08-22T18:13:01.538Z"}
+{"level":"info","message":"Instruction MACID_003 processed successfully","timestamp":"2025-08-22T18:13:01.539Z"}
+{"level":"info","message":"Received SIGINT. Shutting down gracefully...","timestamp":"2025-08-22T18:13:47.661Z"}
